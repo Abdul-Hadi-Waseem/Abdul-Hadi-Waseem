@@ -2,8 +2,8 @@
 
 <p align="center">
   <b>I build systems that scale.</b><br>
-  Event-driven architectures, real-time voice AI, ML-powered recommendations and payments.<br>
-  Designed to grow, running in production, used by real people.
+  Video streaming for 5M+ monthly users, event-driven microservices, real-time AI agents,<br>
+  and the security that keeps all of it locked down.
 </p>
 
 <p align="center">
