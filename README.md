@@ -1,15 +1,16 @@
 # Hey, I'm Abdul Hadi 👋
 
-**I get annoyed professionally.** Something wastes my time twice, and the third time there's a tool for it.
+### I build systems that take a beating and keep going. ⚡
 
-The rest of the time I build the backend stuff nobody notices until it breaks:
+Event-driven, distributed, real-time, in production, with real users hammering them.
 
-- 📨 **Kafka pipelines** that keep moving while everyone sleeps
-- 🎙️ **Voice AI** that talks back in real time
-- 💳 **Payments** across several gateways, because one was too easy
-- 🧠 **Recommendations** that try to know what you want before you do
+- ⚡ **Event-driven pipelines.** Kafka-powered microservices that move events non-stop and don't fall over when traffic spikes.
+- 🎙️ **Real-time voice AI.** Machines that listen, think and talk back while you're still on the line.
+- 💳 **Multi-gateway payments.** Several providers, one flow, zero patience for lost money.
+- 🧠 **ML recommendation engines.** From raw behaviour to "how did it know?"
+- 🏗️ **Distributed systems.** Clean service boundaries, built for real load, not for slides.
 
-TypeScript is home. Everything else is a road trip.
+**TypeScript and Node.js are my home turf.** And when something annoys me twice, I build a tool for it and ship it to npm. 👇
 
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:hadiwaseem.lh@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdul-hadi-waseem-881295232/)
