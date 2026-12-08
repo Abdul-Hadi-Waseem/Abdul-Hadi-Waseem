@@ -48,6 +48,11 @@
   </tr>
 </table>
 
+<p align="center">
+  🎯 <b>Currently building: deadshot.</b> <i>"What can the internet see of us?"</i><br>
+  Maps the attack surface of systems you own and puts it in one report. Coming soon.
+</p>
+
 <br>
 
 <p align="center">
