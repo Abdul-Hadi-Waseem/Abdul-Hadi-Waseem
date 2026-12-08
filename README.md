@@ -14,7 +14,7 @@
 
 <br>
 
-<table>
+<table align="center">
   <tr>
     <td width="50%" valign="top">
       <h3>👀 <a href="https://github.com/Abdul-Hadi-Waseem/stillhere">stillhere</a></h3>
