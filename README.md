@@ -7,6 +7,22 @@ TypeScript/Node.js is home base. Deep in Kafka-based microservices, real-time vo
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:hadiwaseem.lh@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdul-hadi-waseem-881295232/)
 [![X](https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white)](https://x.com/AbdulHadiWasee3)
+[![npm](https://img.shields.io/badge/npm-CB3837?style=flat&logo=npm&logoColor=white)](https://www.npmjs.com/~abdul-hadi-waseem)
+
+---
+
+## 😤 It annoyed me, so I built a tool
+
+I run into a problem, I get annoyed, I build the fix. Then I put it out there, because it's probably annoying you too.
+
+| The problem | The fix | |
+|---|---|---|
+| "I was **reading**, not idle!" | **[stillhere](https://github.com/Abdul-Hadi-Waseem/stillhere)** taps you on the shoulder before your Mac counts you as idle. | [![version](https://img.shields.io/npm/v/stillhere?style=flat&label=&color=CB3837)](https://www.npmjs.com/package/stillhere) [![downloads](https://img.shields.io/npm/dm/stillhere?style=flat&label=downloads&color=555)](https://www.npmjs.com/package/stillhere) |
+| "Port 3000 is already in use." By **what**?! | **[portlight](https://github.com/Abdul-Hadi-Waseem/portlight)** names the culprit and stops it safely from the menu bar. | [![version](https://img.shields.io/npm/v/portlight?style=flat&label=&color=CB3837)](https://www.npmjs.com/package/portlight) [![downloads](https://img.shields.io/npm/dm/portlight?style=flat&label=downloads&color=555)](https://www.npmjs.com/package/portlight) |
+| "Can you push something to this stream URL?" | **[pushlive](https://github.com/Abdul-Hadi-Waseem/pushlive)** sends a live test stream in one command. No video files needed. | [![version](https://img.shields.io/npm/v/pushlive?style=flat&label=&color=CB3837)](https://www.npmjs.com/package/pushlive) [![downloads](https://img.shields.io/npm/dm/pushlive?style=flat&label=downloads&color=555)](https://www.npmjs.com/package/pushlive) |
+| "Is my Mac actually secure?" | **[mac-guard](https://github.com/Abdul-Hadi-Waseem/mac-guard)** audits it and shows the answer on a local dashboard. Nothing leaves the laptop. |  |
+
+The ones with a version badge install with `npm install -g <name>`. If one saves you from the same headache, leave a ⭐.
 
 ---
 
