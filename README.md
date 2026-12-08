@@ -10,7 +10,7 @@ Event-driven, distributed, real-time, in production, with real users hammering t
 - 🧠 **ML recommendation engines.** From raw behaviour to "how did it know?"
 - 🏗️ **Distributed systems.** Clean service boundaries, built for real load, not for slides.
 
-**TypeScript and Node.js are my home turf.** And when something annoys me twice, I build a tool for it and ship it to npm. 👇
+**TypeScript and Node.js are my home turf.** And when something annoys me twice, I build a tool for it. 👇
 
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:hadiwaseem.lh@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdul-hadi-waseem-881295232/)
