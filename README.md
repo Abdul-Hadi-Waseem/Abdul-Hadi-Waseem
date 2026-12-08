@@ -1,8 +1,9 @@
-<h1 align="center">If it annoys me twice, I build a tool for it.</h1>
+<h1 align="center">Hey, I'm Abdul Hadi 👋</h1>
 
 <p align="center">
-  Hey, I'm <b>Abdul Hadi</b>, a backend engineer from Karachi.<br>
-  I work on voice AI, payments and recommendations. The tools below are what happens when I get annoyed.
+  <b>I build systems that scale.</b><br>
+  Event-driven architectures, real-time voice AI, ML-powered recommendations and payments.<br>
+  Designed to grow, running in production, used by real people.
 </p>
 
 <p align="center">
@@ -13,6 +14,8 @@
 </p>
 
 <br>
+
+<h2 align="center">If it annoys me twice, I build a tool for it.</h2>
 
 <table align="center">
   <tr>
