@@ -1,8 +1,15 @@
-# Hi, I'm Abdul Hadi 👋
+# Hey, I'm Abdul Hadi 👋
 
-Backend engineer, 3+ years in production. I build distributed systems, event-driven pipelines, and applied AI that actually ships to real users.
+**I get annoyed professionally.** Something wastes my time twice, and the third time there's a tool for it.
 
-TypeScript/Node.js is home base. Deep in Kafka-based microservices, real-time voice AI, multi-gateway payments, and ML recommendation systems. Clean service boundaries, systems that hold up under real load.
+The rest of the time I build the backend stuff nobody notices until it breaks:
+
+- 📨 **Kafka pipelines** that keep moving while everyone sleeps
+- 🎙️ **Voice AI** that talks back in real time
+- 💳 **Payments** across several gateways, because one was too easy
+- 🧠 **Recommendations** that try to know what you want before you do
+
+TypeScript is home. Everything else is a road trip.
 
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:hadiwaseem.lh@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdul-hadi-waseem-881295232/)
@@ -26,7 +33,7 @@ The ones with a version badge install with `npm install -g <name>`. If one saves
 
 ---
 
-## 🧰 Toolbox
+## 🧰 Weapons of choice
 
 **Backend**
 
